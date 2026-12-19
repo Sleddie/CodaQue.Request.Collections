@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net5.0;netcoreapp3.0;netstandard2.1</TargetFrameworks>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.1</Version>
+    <Authors>Sleddie</Authors>
+    <Copyright>Copyright (c) 2026 Sleddie</Copyright>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+    <PackageProjectUrl>https://github.com/Sleddie/CodaQue.Request.Collections</PackageProjectUrl>
+    <PackageReleaseNotes># v1.0.1
+New name for the project (equivalent to EcoSQL.Request.Item v2.0.1).</PackageReleaseNotes>
+    <PackageTags>codaque;sql;query;async;collection</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CodaQue.Request" Version="1.0.1" />
+    <PackageReference Include="Dapper" Version="2.1.100" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md">
+      <PackagePath>\</PackagePath>
+      <Pack>True</Pack>
+    </None>
+  </ItemGroup>
+
+</Project>
