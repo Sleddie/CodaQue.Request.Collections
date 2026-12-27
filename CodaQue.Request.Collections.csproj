@@ -11,7 +11,7 @@
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
-    <PackageProjectUrl>https://github.com/Sleddie/CodaQue.Request.Collections</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Sleddie/CodaQue.Request.Collections</RepositoryUrl>
     <PackageReleaseNotes># v1.0.2
 .NET 10.0 added as target framework.</PackageReleaseNotes>
     <PackageTags>codaque;sql;query;async;collection</PackageTags>
